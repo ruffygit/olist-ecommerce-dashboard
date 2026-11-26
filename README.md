@@ -1,4 +1,5 @@
-# Olist E-Commerce Performance by Rafi
+
+# Olist E-Commerce Performance by Rafi using MCP / Codex
 
 A responsive, single-page dashboard for Olist sales, delivery, reviews and payment performance. Data is served live by seven read-only Supabase views and visualized with Recharts.
 
