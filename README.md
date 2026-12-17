@@ -71,3 +71,6 @@ Vite embeds `VITE_` values in the public browser bundle; only public Supabase cr
 
 ### CI Learning Exercise
 This project uses GitHub Actions for automated build validation and Playwright smoke tests.
+
+### Pull Request Exercise
+Validating feature branches through GitHub Actions.
