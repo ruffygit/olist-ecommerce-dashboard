@@ -68,3 +68,6 @@ MCP is used by Codex during development and is not bundled into, or called by, t
 4. Deploy and open the generated URL. Verify that the seven view requests succeed in the browser network panel.
 
 Vite embeds `VITE_` values in the public browser bundle; only public Supabase credentials belong there.
+
+### CI Learning Exercise
+This project uses GitHub Actions for automated build validation and Playwright smoke tests.
